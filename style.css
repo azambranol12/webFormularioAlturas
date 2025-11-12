@@ -1,0 +1,146 @@
+/*El body el fondo de todo la caja principal*/
+
+body {
+  padding: 0px;
+  margin:0 auto;    
+  background-color: #749b7567;
+  height: 100vh;
+  width: 100%;
+}
+
+/*La cabeza principal donde se encuentra el navegador y el menú que tiene una lista*/
+#tituloA{
+    width:100%;
+    box-sizing: border-box;
+
+    background-color: rgb(1, 68, 1);
+    padding: 0.7326007326007326%; /* 10 * 100 / 1365*/
+    box-shadow: 0.14652014652014652014652014652015% 0.14652014652014652014652014652015% 0.14652014652014652014652014652015% rgb(0, 0, 0, 0.3); /* 2px * 100 / 1365px*/
+    color: white;
+    text-align: center;
+    height: 10.515247108307045215562565720294vh; /* 100 * 100 / 951*/
+}
+
+header{
+    width: 100%;
+    box-sizing: border-box;
+    background-color: green;
+    padding: 0.7326007326007326%;   /* 10 * 100 / 1365*/
+    box-shadow: 0.14652014652014652014652014652015% 0.14652014652014652014652014652015% 0.14652014652014652014652014652015% rgb(0, 0, 0, 0.3); /* 2px * 100 / 1365px*/
+    height: 8.9379600420609884332281808622503vh; /* 85 * 100 / 951*/
+}
+
+nav{
+    width: 98.534798534798534798534798534799%; /* 1345 *100 / 1365*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.465201465201465%;/* 20 *100 / 1365*/
+}   
+
+
+nav a{
+    text-decoration: none;
+    padding: 1.1320754716981132075471698113208%; /* 15 *100 / 1365 **/
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s; /*Una pequeña transicion para que se vea dinamica la lista del menu*/
+}
+
+nav a:hover{
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 4px;
+    color: yellow;
+}
+
+#cajaPrincipal{
+    width: 100%;
+    position: relative;
+    height: 78.759200841219768664563617245005vh; /* 749 * 100 / 951 */
+}
+
+#cajaizq {
+    float: left;
+    width: 19.78021978021978021978021978022%; /* 270 *100 / 1365 */
+    background: linear-gradient(180deg, #7be27b, #3ea93e);
+    color: #ffffff;
+    text-align: left;
+    padding: 1.8315018315018315018315018315018% 2.1978021978021978021978021978022%; /* 25 *100 / 1365 //// 30 * 100 / 1365 */
+    border-radius: 0.87912087912087912087912087912088%; /* 12 * 100 / 1365*/
+    box-shadow: 0 0.29304029304029304029304029304029% 0.87912087912087912087912087912088%  rgba(0, 0, 0, 0.2); /* 4 *100 / 1365 //// 12 * 100 / 1365 */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    position: relative;
+    height: 650px;/*  650 * 100 / 1188*/
+}
+#cajaizq img{
+    width: 74.074%; /* 200 * 100 / 270 */
+    height: 150px; /* 150 * 100 / 570px *x/
+    margin: 0 auto;
+    border-radius: 1.111%; /* 3 * 100 / 270 */
+    display: block; 
+    margin: 0 auto;
+}
+
+#cajaizq p {
+    position: absolute;
+    bottom: 0px; /* lo deja pegado al borde inferior */
+    left: 11.11%; /* 30 * 100 / 270 */
+}
+
+#formulario {
+    width: 21.260073260073260073260073260073%; /* 290 * 100% / 1365px*/
+    margin-top: 5.8608058608058608058608058608059%; /* 80px * 100% / 1365px*/
+    padding: 1.8315018315018315018315018315018% 2.1978021978021978021978021978022%;/* 25px y 30px * 100% / 1365px*/
+    position: relative;
+    background-color: #e8f5e9;
+    border: 2px solid #4caf50;
+    border-radius: 12px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    left: 300px;
+    height: 520px; /* 490 * 100 / 749px */
+}
+
+#formulario h1{
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 3.448275862068965517241379310345%; /* 10 * 100 / 290 */
+}
+
+#formulario h4{
+    text-align: justify;
+    color: #33691e;
+    font-weight: normal;
+    margin-bottom: 6.89655172413793103448275862069%; /* 20 * 100 / 290 */
+}
+
+
+#formulario fieldset{
+    border: 0.34482758620689655172413793103448% solid #81c784; /* 1 * 100 / 290 */
+    border-radius: 2.758620689655172413793103448276%; /* 8 * 100 / 290 */
+    padding: 5.172413793103448275862068965517% 6.89655172413793103448275862069%; /* 15 * 100 / 290  y  20 * 100 / 290 */
+    background-color: #f1f8e9;
+}
+
+#formulario legend {
+    color: #2e7d32;
+    font-weight: bold;
+    padding: 0 1.7241379310344827586206896551724%; /* 5 * 100 / 290 */
+}
+
+#formulario p {
+    margin-bottom: 6.1983471074380165289256198347107%; /* 15 * 100 / 242 */
+}
+
+#formulario label {
+    color: #2e7d32;
+}
+
+#formulario input[type="text"]{
+    width: 90%; /* se mantiene igual */
+    padding: 3.305785123966942148760330578512% 8.264462809917355371900826446281% 3.305785123966942148760330578512% 8.264462809917355371900826446281%; /* 8 * 100 / 242 y 20 * 100 / 242 */
+    border: 0.41322314049586776859504132231405% solid #4caf50; /* 1 * 100 / 242 */
+    border-radius: 2.0661157024793388429752066115702%; /* 5 * 100 / 242 */
+    color: blue;
+}

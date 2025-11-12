@@ -1,0 +1,4 @@
+1-Para realizar los cambios de anchura y altura nos basamos siempre en su contenedor y haces una regla de tres de su tamaño y la caja contenedora teniendo en cuenta el padding siempre.
+2-A la hora de cuando he realizado un cambio me fijaba en el F12 del navegador ahí podía mirar si el cambio estaba bien y si la caja respetaba con los porcentajes o vh el cambio que yo había hecho. 
+
+No he guardado la versión anterior la de solo pixeles. 
